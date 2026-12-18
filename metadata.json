@@ -1,0 +1,8 @@
+{
+  "name": "Anxiety Coping Statements Poster Maker",
+  "description": "Create and export 100% vector printable anxiety coping statements mental health posters in US Letter or A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
