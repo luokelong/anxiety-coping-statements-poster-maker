@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Anxiety Coping Statements Poster Maker
 
 Design and print calming, frame-ready **Anxiety Coping Statements** wall art right from your browser—no design software needed. **Anxiety Coping Statements Poster Maker** lets therapists, teachers, parents, and individuals start from curated mental health preset packs or personalize every affirmation, choose from four clean print styles, toggle minimalist framing and a bottom breathing cue, and download a crisp 100% vector PDF in US Letter or A4.
